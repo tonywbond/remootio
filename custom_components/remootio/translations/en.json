@@ -1,0 +1,24 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up your Remootio device",
+        "description": "Enter the details shown in the Remootio app under **Settings → Websocket API**.",
+        "data": {
+          "host": "IP address or hostname",
+          "api_secret_key": "API Secret Key",
+          "api_auth_key": "API Auth Key",
+          "name": "Friendly name"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to the device. Check the IP address and that the Websocket API is enabled.",
+      "invalid_auth": "Invalid API Secret Key or API Auth Key.",
+      "unknown": "An unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This Remootio device is already configured."
+    }
+  }
+}
